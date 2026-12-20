@@ -1,0 +1,6 @@
+*.m text eol=lf linguist-language=MATLAB
+*.md text eol=lf
+*.txt text eol=lf
+*.png binary
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -1,0 +1,6 @@
+function labfig(w,h)
+if nargin < 2, w = 1080; h = 500; end
+figure('Visible','off','Color','w','Position',[40 40 w h], ...
+    'DefaultAxesFontSize',11,'DefaultLineLineWidth',1.45, ...
+    'DefaultAxesBox','on','DefaultAxesXGrid','on','DefaultAxesYGrid','on');
+end

@@ -1,0 +1,17 @@
+# Включаем только папки лабораторных и файлы репозитория.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/lab01/
+!/lab02/
+!/lab03/
+
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.log
+slprj/
+Thumbs.db
+.DS_Store
